@@ -43,3 +43,6 @@ Suggested measures: `Total Layoffs = SUM(v1_kpi_summary[reported_layoffs])`,
 
 ## Data
 `data/layoffs.csv` - layoffs dataset from Kaggle (layoffs.fyi-based). Check the source's terms before republishing.
+
+## Dataset
+Source, size and download steps: [`data/README.md`](data/README.md).
