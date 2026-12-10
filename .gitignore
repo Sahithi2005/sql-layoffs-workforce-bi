@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.db
+*.joblib
+.pytest_cache/
+outputs/*
+!outputs/.gitkeep
+!outputs/metrics.json

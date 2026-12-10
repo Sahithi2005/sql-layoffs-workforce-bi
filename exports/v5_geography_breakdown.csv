@@ -1,0 +1,216 @@
+year,country,layoff_events,companies,reported_layoffs
+2020,Australia,4,4,126.0
+2020,Brazil,22,21,3341.0
+2020,Bulgaria,1,1,120.0
+2020,Canada,33,33,1216.0
+2020,China,2,2,0.0
+2020,Czech Republic,1,1,0.0
+2020,Denmark,1,1,40.0
+2020,Estonia,3,3,124.0
+2020,France,1,1,0.0
+2020,Germany,9,9,531.0
+2020,Hong Kong,2,2,700.0
+2020,India,39,34,12932.0
+2020,Indonesia,9,8,880.0
+2020,Ireland,1,1,21.0
+2020,Israel,6,6,224.0
+2020,Malaysia,1,1,50.0
+2020,Mexico,1,1,90.0
+2020,Myanmar,1,1,200.0
+2020,Netherlands,3,3,4600.0
+2020,Nigeria,3,3,391.0
+2020,Portugal,2,2,115.0
+2020,Singapore,10,8,2361.0
+2020,South Africa,1,1,0.0
+2020,Sweden,1,1,100.0
+2020,Switzerland,1,1,62.0
+2020,United Arab Emirates,3,3,536.0
+2020,United Kingdom,17,17,1858.0
+2020,United States,455,437,50380.0
+2020,Uruguay,1,1,0.0
+2020,Vietnam,1,1,0.0
+2021,Canada,1,1,45.0
+2021,China,1,1,1800.0
+2021,Germany,2,2,387.0
+2021,India,5,5,4080.0
+2021,Singapore,1,1,21.0
+2021,United Kingdom,2,2,20.0
+2021,United States,32,32,9470.0
+2022,Argentina,5,5,323.0
+2022,Australia,35,32,1303.0
+2022,Austria,3,2,570.0
+2022,Bahrain,1,1,0.0
+2022,Belgium,1,1,0.0
+2022,Brazil,40,35,5107.0
+2022,Canada,54,47,4110.0
+2022,Chile,2,2,30.0
+2022,China,12,12,2630.0
+2022,Colombia,4,4,30.0
+2022,Denmark,4,4,350.0
+2022,Egypt,2,2,0.0
+2022,Estonia,1,1,143.0
+2022,Finland,1,1,250.0
+2022,France,3,3,507.0
+2022,Germany,47,41,3767.0
+2022,Ghana,1,1,0.0
+2022,Greece,1,1,0.0
+2022,Hong Kong,3,3,30.0
+2022,Hungary,1,1,0.0
+2022,India,70,59,14224.0
+2022,Indonesia,14,12,2281.0
+2022,Ireland,3,3,209.0
+2022,Israel,41,37,2809.0
+2022,Kenya,7,6,349.0
+2022,Lithuania,1,1,60.0
+2022,Luxembourg,3,3,45.0
+2022,Malaysia,3,3,50.0
+2022,Mexico,4,3,360.0
+2022,Netherlands,10,10,5420.0
+2022,New Zealand,2,2,45.0
+2022,Nigeria,9,9,1020.0
+2022,Norway,4,3,140.0
+2022,Pakistan,3,2,0.0
+2022,Peru,1,1,0.0
+2022,Poland,1,1,25.0
+2022,Romania,1,1,80.0
+2022,Russia,1,1,400.0
+2022,Senegal,1,1,300.0
+2022,Seychelles,4,3,75.0
+2022,Singapore,19,14,3544.0
+2022,Spain,1,1,0.0
+2022,Sweden,20,16,2229.0
+2022,Switzerland,1,1,0.0
+2022,Thailand,1,1,55.0
+2022,Turkey,1,1,0.0
+2022,United Arab Emirates,4,4,552.0
+2022,United Kingdom,46,42,2551.0
+2022,United States,730,630,108346.0
+2022,Vietnam,2,1,0.0
+2023,Argentina,1,1,0.0
+2023,Australia,34,30,2184.0
+2023,Austria,2,2,70.0
+2023,Brazil,25,22,2975.0
+2023,Canada,48,43,4776.0
+2023,Cayman Islands,1,1,1000.0
+2023,Chile,3,3,295.0
+2023,China,14,13,2760.0
+2023,Colombia,1,1,100.0
+2023,Czech Republic,1,1,0.0
+2023,Estonia,5,4,302.0
+2023,Finland,5,5,70.0
+2023,France,13,11,1178.0
+2023,Germany,42,34,13199.0
+2023,Ghana,1,1,150.0
+2023,Hong Kong,1,1,0.0
+2023,India,127,112,16398.0
+2023,Indonesia,13,13,1400.0
+2023,Ireland,5,5,357.0
+2023,Israel,36,31,1988.0
+2023,Italy,1,1,0.0
+2023,Japan,3,3,285.0
+2023,Kenya,5,5,639.0
+2023,Luxembourg,1,1,0.0
+2023,Mexico,3,3,0.0
+2023,Netherlands,7,6,8335.0
+2023,New Zealand,8,8,1055.0
+2023,Nigeria,12,11,634.0
+2023,Norway,2,2,250.0
+2023,Philippines,1,1,0.0
+2023,Poland,5,5,178.0
+2023,Portugal,1,1,0.0
+2023,Romania,2,2,172.0
+2023,Saudi Arabia,1,1,340.0
+2023,Singapore,15,14,1119.0
+2023,South Korea,3,3,395.0
+2023,Spain,6,5,499.0
+2023,Sweden,9,6,11295.0
+2023,Switzerland,5,5,300.0
+2023,Ukraine,1,1,50.0
+2023,United Kingdom,59,50,12132.0
+2023,United States,860,733,178725.0
+2023,Unknown,2,2,55.0
+2024,Australia,1,1,60.0
+2024,Austria,2,2,270.0
+2024,Belgium,1,1,50.0
+2024,Canada,21,20,3364.0
+2024,Cayman Islands,1,1,60.0
+2024,Chile,1,1,200.0
+2024,China,2,2,1000.0
+2024,Cyprus,1,1,200.0
+2024,Czech Republic,2,2,316.0
+2024,Denmark,2,2,379.0
+2024,Estonia,1,1,13.0
+2024,Finland,1,1,0.0
+2024,France,6,5,343.0
+2024,Germany,18,17,11919.0
+2024,India,46,43,8895.0
+2024,Indonesia,4,2,1150.0
+2024,Ireland,2,2,290.0
+2024,Israel,35,30,3305.0
+2024,Japan,3,3,4000.0
+2024,Kenya,2,2,1060.0
+2024,Lithuania,2,2,0.0
+2024,Malta,1,1,29.0
+2024,Netherlands,4,4,650.0
+2024,Nigeria,6,6,128.0
+2024,Norway,3,3,215.0
+2024,Pakistan,2,2,0.0
+2024,Poland,1,1,250.0
+2024,Singapore,9,8,488.0
+2024,Spain,3,2,76.0
+2024,Sweden,8,6,1920.0
+2024,United Arab Emirates,1,1,0.0
+2024,United Kingdom,15,15,5461.0
+2024,United States,426,364,106727.0
+2024,Uruguay,2,1,104.0
+2025,Australia,6,5,420.0
+2025,Austria,1,1,0.0
+2025,Canada,11,11,2276.0
+2025,Cyprus,1,1,80.0
+2025,Denmark,1,1,100.0
+2025,Estonia,2,2,355.0
+2025,Germany,9,8,1635.0
+2025,India,38,33,6555.0
+2025,Ireland,2,1,300.0
+2025,Israel,31,30,3027.0
+2025,Japan,2,2,0.0
+2025,Netherlands,3,3,870.0
+2025,Nigeria,4,4,320.0
+2025,Portugal,1,1,66.0
+2025,Sweden,3,3,3000.0
+2025,Switzerland,1,1,106.0
+2025,United Kingdom,11,11,440.0
+2025,United States,205,162,102756.0
+2025,Uruguay,1,1,300.0
+2026,Australia,10,10,5331.0
+2026,Austria,1,1,0.0
+2026,Brazil,3,3,516.0
+2026,Canada,17,14,1417.0
+2026,Cayman Islands,2,1,60.0
+2026,Chile,1,1,0.0
+2026,Cyprus,1,1,225.0
+2026,Czech Republic,1,1,250.0
+2026,Denmark,1,1,50.0
+2026,Egypt,1,1,58.0
+2026,Estonia,2,2,267.0
+2026,Germany,10,10,905.0
+2026,India,28,28,6855.0
+2026,Indonesia,1,1,0.0
+2026,Ireland,4,4,534.0
+2026,Israel,47,46,5726.0
+2026,Kenya,2,2,1108.0
+2026,Morocco,1,1,0.0
+2026,Netherlands,5,5,2500.0
+2026,New Zealand,1,1,250.0
+2026,Nigeria,5,5,233.0
+2026,Norway,3,3,400.0
+2026,Poland,1,1,200.0
+2026,Portugal,1,1,0.0
+2026,Seychelles,1,1,0.0
+2026,Singapore,5,5,0.0
+2026,Sweden,5,5,2035.0
+2026,Switzerland,2,2,114.0
+2026,Turkey,1,1,220.0
+2026,United Arab Emirates,2,2,0.0
+2026,United Kingdom,10,10,1482.0
+2026,United States,232,193,113435.0
